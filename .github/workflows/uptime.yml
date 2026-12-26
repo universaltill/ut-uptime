@@ -83,6 +83,7 @@ jobs:
           https://cloud.universaltill.com/healthz|200
           https://cloud.universaltill.com/ui/|200,301,302
           https://id.universaltill.com/|200,302
+          https://translate.universaltill.com/|200,301,302
           "
 
           # The alerting path is GitHub's own failure email, and an alert path
